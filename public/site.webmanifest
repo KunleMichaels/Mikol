@@ -1,0 +1,12 @@
+{
+  "name": "Mikol — Software Consultancy",
+  "short_name": "Mikol",
+  "description": "Senior software consultancy for fintech, payments, and developer-facing products.",
+  "icons": [
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ],
+  "theme_color": "#111A4D",
+  "background_color": "#0B0E14",
+  "display": "standalone"
+}

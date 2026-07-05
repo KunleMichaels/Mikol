@@ -1,0 +1,7 @@
+<svg width="230" height="64" viewBox="0 0 230 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mikol">
+  <rect width="64" height="64" rx="15" fill="#1A2668"/>
+  <path d="M14 46 L14 20 L26 33" fill="none" stroke="#5A9BFF" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M50 46 L50 20 L38 33" fill="none" stroke="#5A9BFF" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M26 33 C 30 25, 43 26, 42 35 C 41 43, 30 43, 31 35.5" fill="none" stroke="#F5B841" stroke-width="4.6" stroke-linecap="round"/>
+  <text x="82" y="41" font-family="'Space Grotesk', system-ui, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.5" fill="#141414">Mikol</text>
+</svg>
