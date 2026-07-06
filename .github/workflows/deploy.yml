@@ -34,11 +34,8 @@ jobs:
         run: npm ci
 
       - name: Build
-        # Sets the base path to "/<repo-name>/" automatically from the repo,
-        # so you never have to hardcode it.
-        run: |
-          REPO_NAME="${GITHUB_REPOSITORY#*/}"
-          VITE_BASE="/${REPO_NAME}/" npm run build
+        # Custom domain (mikol.dev) uses "/" as base path
+        run: npm run build
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
